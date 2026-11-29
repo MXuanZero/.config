@@ -89,8 +89,8 @@ function show_prompt_char -d "Terminate with a nice prompt char"
 end
 
 function fish_prompt
-  # use tput to move cursor to line start
-  echo -ne (tput cr)
+  # 移动光标到行首（用 \r 替代 tput，避免依赖 terminfo/xterm-kitty）
+  echo -ne \r
 
   show_ssh_status
   show_host

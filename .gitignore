@@ -15,3 +15,5 @@ tmux/oh-my-tmux
 qimgv/savedState.conf
 # fish 机器本地状态（绝对路径、universal variables），由 fish 自行生成
 fish/fish_variables
+# fish 本机独有配置（如 ~/.pi/agent/bin），不纳入版本控制
+fish/conf.d/local.fish
